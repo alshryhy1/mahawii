@@ -4,6 +4,9 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>دينار العرب · DNAR</title>
+<meta name="description" content="الموقع الرسمي لعملة دينار العرب DNAR على شبكة BNB. العقد 0x3787523083Aec1A1F86D09000cd970DCeb6C7d04. التواصل: info@dinaralarab.com"/>
+<link rel="canonical" href="https://dinaralarab.com/"/>
+<link rel="icon" href="logo.svg" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet"/>
 <style>
 :root{--ink:#100e0b;--paper:#f3ead7;--gold:#d7b56d;--gold-2:#f0d7a2;--line:rgba(215,181,109,.35)}
@@ -12,7 +15,7 @@
 .wrap{width:min(1080px,calc(100% - 40px));margin:0 auto;padding:28px 0 80px}
 header{display:flex;justify-content:space-between;align-items:center}
 .brand{display:flex;align-items:center;gap:12px;color:var(--gold);letter-spacing:.08em;font-size:13px}
-.coin{width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-family:Amiri,serif}
+.coin{width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);display:block}
 .hero{display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center;padding:48px 0 24px}
 h1{font-family:Amiri,serif;font-size:clamp(64px,9vw,108px);line-height:.95;margin:0}
 h2{font-family:Amiri,serif;font-size:34px;margin:0 0 8px}
@@ -36,14 +39,16 @@ input{width:min(360px,100%);background:#0b0a08;color:var(--paper);border:1px sol
 .name{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid rgba(215,181,109,.18)}
 .name b{font-size:18px}.name span{color:#b5a78f;direction:ltr}
 .note{margin-top:18px;color:#cbbfa8}
+.contact a{color:var(--gold-2)}
+.en{direction:ltr;text-align:left;margin-top:18px}
 @media(max-width:800px){.hero,.grid,.facts{grid-template-columns:1fr}.medallion{order:-1}h1{font-size:64px}}
 </style>
 </head>
 <body>
 <div class="frame"><div class="wrap">
 <header>
-  <div class="brand"><div class="coin">د</div><span>DNAR</span></div>
-  <div class="brand">BNB SMART CHAIN</div>
+  <div class="brand"><img class="coin" src="logo.svg" width="42" height="42" alt="شعار DNAR"/><span>DNAR</span></div>
+  <div class="brand">dinaralarab.com</div>
 </header>
 <section class="hero">
   <div>
@@ -86,6 +91,22 @@ input{width:min(360px,100%);background:#0b0a08;color:var(--paper);border:1px sol
   <h2>الأسماء</h2>
   <p class="muted" id="empty">جاري قراءة السجل.</p>
   <div class="names" id="names"></div>
+</section>
+<section class="grid">
+  <article>
+    <h2>عن العملة</h2>
+    <p>دينار العرب عملة رقمية خاصة على شبكة BNB Smart Chain. اسمها في العقد Dinar Alarab، ورمزها DNAR. العرض الكلي مليار وحدة، ولكل وحدة 18 خانة عشرية. الموقع الرسمي هو dinaralarab.com، والعقد المنشور على BscScan هو المرجع قبل أي تحويل.</p>
+  </article>
+  <article class="contact">
+    <h2>التواصل</h2>
+    <p>الموقع الرسمي: <a href="https://dinaralarab.com">https://dinaralarab.com</a></p>
+    <p>البريد الرسمي: <a href="mailto:info@dinaralarab.com">info@dinaralarab.com</a></p>
+    <p>صفحة العقد: <a href="https://bscscan.com/token/0x3787523083Aec1A1F86D09000cd970DCeb6C7d04">BscScan</a></p>
+  </article>
+</section>
+<section class="registry en">
+  <h2>Dinar Alarab (DNAR)</h2>
+  <p>Dinar Alarab is a private BEP-20 token on BNB Smart Chain. The official website is https://dinaralarab.com. The official contact email is info@dinaralarab.com. Contract address: 0x3787523083Aec1A1F86D09000cd970DCeb6C7d04. Total supply: 1,000,000,000. Decimals: 18. This token is not a national currency and is not a promise of profit.</p>
 </section>
 <p class="note">العملة خاصة بصاحب العقد. ليست دينار دولة ولا وعداً بربح. السيولة في السوق صغيرة، وPancakeSwap قد يعرض تحذير High Risk. الرقم الكبير في المحفظة سعر شاشة.</p>
 </div></div>
