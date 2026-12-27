@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="DNAR">
-  <circle cx="16" cy="16" r="15" fill="#100e0b" stroke="#d7b56d" stroke-width="1.5"/>
-  <circle cx="16" cy="16" r="11.5" fill="none" stroke="#d7b56d" stroke-width="0.6" opacity="0.7"/>
-  <text x="16" y="20.5" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#f0d7a2">د</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#d7b56d"/><circle cx="16" cy="16" r="14" fill="#100e0b"/><path fill="#f0d7a2" d="M14.5 23.5Q10.03 23.5 10.03 20.9Q10.03 20.2 10.32 19.42Q10.6 18.63 11.03 18.2Q11.87 18.87 12.93 19.2Q14 19.53 15.57 19.53Q17.73 19.53 19.93 18.83Q19.4 17.87 18.95 17.13Q18.5 16.4 18.13 15.87Q17.2 14.5 16.6 13.48Q16 12.47 16 11.83Q16 10.77 16.85 9.8Q17.7 8.83 18.8 8.5Q19.07 9.37 19.43 10.4Q19.8 11.43 20.18 12.43Q20.57 13.43 20.83 14.17Q21.3 15.43 21.63 16.53Q21.97 17.63 21.97 18.53Q21.97 18.83 21.78 19.52Q21.6 20.2 21.33 20.93Q21.07 21.67 20.8 22.2Q19.6 22.8 17.93 23.15Q16.27 23.5 14.5 23.5Z"/></svg>
