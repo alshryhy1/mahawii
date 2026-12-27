@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>دينار العرب · DNAR</title>
-<meta name="description" content="الموقع الرسمي لعملة دينار العرب DNAR على شبكة BNB. العقد 0x3787523083Aec1A1F86D09000cd970DCeb6C7d04. التواصل: info@dinaralarab.com"/>
+<title>دينار العرب · Dinar Alarab (DNAR)</title>
+<meta name="description" content="Dinar Alarab (DNAR) is an independent BEP-20 token on BNB Smart Chain. Contract 0x3787523083Aec1A1F86D09000cd970DCeb6C7d04. Contact: info@dinaralarab.com"/>
 <link rel="canonical" href="https://dinaralarab.com/"/>
 <link rel="icon" href="logo.svg" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet"/>
@@ -32,7 +32,7 @@ h2{font-family:Amiri,serif;font-size:34px;margin:0 0 8px}
 .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-top:22px}
 article, .registry{border:1px solid var(--line);border-radius:22px;padding:22px;background:rgba(255,255,255,.02)}
 .registry{margin-top:18px}
-p,li{line-height:1.85} .address{margin:14px 0;padding:14px;border-radius:14px;background:#0b0a08;direction:ltr;text-align:left;word-break:break-all;font-family:ui-monospace,monospace}
+p,li{line-height:1.85} .address{margin:14px 0;padding:14px;border-radius:14px;background:#0b0a08;direction:ltr;text-align:left;word-break:break-all;font-family:ui-monospace,monospace;font-size:14px}
 input{width:min(360px,100%);background:#0b0a08;color:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font:inherit}
 .ok{min-height:1.4em;color:#d7eccf;margin-top:8px}.muted{color:#cbbfa8}
 .names{display:grid;gap:10px;margin-top:18px}
@@ -41,22 +41,32 @@ input{width:min(360px,100%);background:#0b0a08;color:var(--paper);border:1px sol
 .note{margin-top:18px;color:#cbbfa8}
 .contact a{color:var(--gold-2)}
 .en{direction:ltr;text-align:left;margin-top:18px}
-@media(max-width:800px){.hero,.grid,.facts{grid-template-columns:1fr}.medallion{order:-1}h1{font-size:64px}}
+[hidden]{display:none!important}
+a.brand{text-decoration:none}
+.lede-en{direction:ltr;text-align:left;width:fit-content;color:#cbbfa8;max-width:38rem;margin:0}
+.en h3{color:var(--gold-2);font-size:18px;margin:26px 0 4px}
+.en ul{margin:0;padding-left:20px}
+.en a,.registry a{color:var(--gold-2)}
+.specs{display:grid;grid-template-columns:max-content 1fr;gap:8px 24px;margin:8px 0 0}
+.specs dt{color:#b5a78f}.specs dd{margin:0;overflow-wrap:anywhere}
+.grid.single{grid-template-columns:1fr}
+@media(max-width:800px){.hero,.grid,.facts{grid-template-columns:1fr}.medallion{order:-1}h1{font-size:64px}.specs{grid-template-columns:1fr;gap:2px}.specs dd{margin-bottom:10px}}
 </style>
 </head>
 <body>
 <div class="frame"><div class="wrap">
 <header>
   <div class="brand"><img class="coin" src="logo.svg" width="42" height="42" alt="شعار DNAR"/><span>DNAR</span></div>
-  <div class="brand">dinaralarab.com</div>
+  <a class="brand" href="#english" lang="en">English</a>
 </header>
 <section class="hero">
   <div>
     <p class="kicker">عملة رقمية · BEP-20 · 18 خانة</p>
     <h1>دينار العرب</h1>
-    <p class="lede">اسمها دينار العرب، ورمزها DNAR. عقدها ثابت على شبكة BNB، والشراء يتم من سوق PancakeSwap.</p>
+    <p class="lede">دينار العرب عملة رقمية مستقلة على شبكة BNB Smart Chain، ورمزها DNAR. عرضها ثابت، وعقدها منشور وموثّق على BscScan.</p>
+    <p class="lede-en" lang="en">Dinar Alarab (DNAR) is an independent BEP-20 token on BNB Smart Chain.</p>
     <div class="actions">
-      <a class="btn btn-gold" href="https://pancakeswap.finance/swap?chain=bsc&amp;outputCurrency=0x3787523083Aec1A1F86D09000cd970DCeb6C7d04">شراء DNAR</a>
+      <a class="btn btn-gold" href="https://pancakeswap.finance/swap?chain=bsc&amp;outputCurrency=0x3787523083Aec1A1F86D09000cd970DCeb6C7d04">PancakeSwap</a>
       <a class="btn btn-line" href="https://bscscan.com/token/0x3787523083Aec1A1F86D09000cd970DCeb6C7d04">عرض العقد</a>
     </div>
   </div>
@@ -70,12 +80,20 @@ input{width:min(360px,100%);background:#0b0a08;color:var(--paper);border:1px sol
 </section>
 <section class="grid">
   <article>
+    <h2>عن العملة</h2>
+    <p>دينار العرب عملة رقمية خاصة على شبكة BNB Smart Chain. اسمها في العقد Dinar Alarab، ورمزها DNAR. أُصدر عرضها الكلي مرة واحدة عند نشر العقد، ولا يمكن زيادة هذا العرض، ولا يخصم العقد رسومًا على التحويلات.</p>
+    <p>يهدف المشروع إلى استخدام DNAR في سجل عام للأسماء على الشبكة. هذا السجل قيد التجهيز وسيظهر هنا عند تفعيله.</p>
+  </article>
+  <article>
     <h2>العقد الرسمي</h2>
     <p>انسخ هذا العنوان قبل أي تحويل. أي عقد آخر بالاسم نفسه عملة مختلفة.</p>
     <p class="address" id="contract">0x3787523083Aec1A1F86D09000cd970DCeb6C7d04</p>
     <button class="btn btn-line" id="copy" type="button">نسخ العنوان</button>
     <p class="ok" id="copied"></p>
   </article>
+</section>
+<div id="registry-area" hidden>
+<section class="grid single">
   <article>
     <h2>السجل</h2>
     <p>أرسل 1,000 DNAR ليظهر اسمك هنا. المبلغ يصل لمحفظة صاحب العملة، ورسوم الشبكة تُدفع من BNB.</p>
@@ -92,23 +110,50 @@ input{width:min(360px,100%);background:#0b0a08;color:var(--paper);border:1px sol
   <p class="muted" id="empty">جاري قراءة السجل.</p>
   <div class="names" id="names"></div>
 </section>
-<section class="grid">
-  <article>
-    <h2>عن العملة</h2>
-    <p>دينار العرب عملة رقمية خاصة على شبكة BNB Smart Chain. اسمها في العقد Dinar Alarab، ورمزها DNAR. العرض الكلي مليار وحدة، ولكل وحدة 18 خانة عشرية. الموقع الرسمي هو dinaralarab.com، والعقد المنشور على BscScan هو المرجع قبل أي تحويل.</p>
-  </article>
-  <article class="contact">
-    <h2>التواصل</h2>
-    <p>الموقع الرسمي: <a href="https://dinaralarab.com">https://dinaralarab.com</a></p>
-    <p>البريد الرسمي: <a href="mailto:info@dinaralarab.com">info@dinaralarab.com</a></p>
-    <p>صفحة العقد: <a href="https://bscscan.com/token/0x3787523083Aec1A1F86D09000cd970DCeb6C7d04">BscScan</a></p>
-  </article>
-</section>
-<section class="registry en">
+</div>
+<section class="registry en" id="english" lang="en">
   <h2>Dinar Alarab (DNAR)</h2>
-  <p>Dinar Alarab is a private BEP-20 token on BNB Smart Chain. The official website is https://dinaralarab.com. The official contact email is info@dinaralarab.com. Contract address: 0x3787523083Aec1A1F86D09000cd970DCeb6C7d04. Total supply: 1,000,000,000. Decimals: 18. This token is not a national currency and is not a promise of profit.</p>
+  <p>Dinar Alarab (DNAR) is an independent BEP-20 token on BNB Smart Chain. It is a private project and is not affiliated with any government or national currency.</p>
+
+  <h3>Token details</h3>
+  <dl class="specs">
+    <dt>Name</dt><dd>Dinar Alarab</dd>
+    <dt>Symbol</dt><dd>DNAR</dd>
+    <dt>Network</dt><dd>BNB Smart Chain</dd>
+    <dt>Standard</dt><dd>BEP-20</dd>
+    <dt>Total supply</dt><dd>1,000,000,000 DNAR</dd>
+    <dt>Decimals</dt><dd>18</dd>
+    <dt>Contract</dt><dd><a href="https://bscscan.com/token/0x3787523083Aec1A1F86D09000cd970DCeb6C7d04">0x3787523083Aec1A1F86D09000cd970DCeb6C7d04</a></dd>
+  </dl>
+
+  <h3>How the contract works</h3>
+  <ul>
+    <li>The full supply was created once, when the contract was deployed.</li>
+    <li>The contract has no function to mint more tokens.</li>
+    <li>The contract does not charge a fee on transfers. Network gas is paid in BNB.</li>
+    <li>The source code is published and verified on <a href="https://bscscan.com/address/0x3787523083Aec1A1F86D09000cd970DCeb6C7d04#code">BscScan</a>.</li>
+  </ul>
+
+  <h3>Name registry</h3>
+  <p>The planned use of DNAR is a public on-chain name registry. A holder will be able to pay 1,000 DNAR to record a chosen name on BNB Smart Chain, and that name will be listed on this website. The 1,000 DNAR payment goes to the token creator's wallet.</p>
+  <p id="registry-status-en">The registry is not active yet. It will appear on this page once it has been activated.</p>
+
+  <h3>Add DNAR to a wallet</h3>
+  <p>In a wallet connected to BNB Smart Chain, import a custom token using the contract address above. Check that the symbol is DNAR and the decimals are 18 before confirming.</p>
+
+  <h3>Contact</h3>
+  <p>Website: <a href="https://dinaralarab.com">https://dinaralarab.com</a><br/>Email: <a href="mailto:info@dinaralarab.com">info@dinaralarab.com</a></p>
+
+  <h3>Disclaimer</h3>
+  <p>DNAR is not legal tender and is not an investment offer or a promise of profit. Trading liquidity is currently very limited, and the price shown by wallets or exchanges may not reflect a price at which tokens can be sold.</p>
 </section>
-<p class="note">العملة خاصة بصاحب العقد. ليست دينار دولة ولا وعداً بربح. السيولة في السوق صغيرة، وPancakeSwap قد يعرض تحذير High Risk. الرقم الكبير في المحفظة سعر شاشة.</p>
+<section class="registry contact">
+  <h2>التواصل</h2>
+  <p>الموقع الرسمي: <a href="https://dinaralarab.com">https://dinaralarab.com</a></p>
+  <p>البريد الرسمي: <a href="mailto:info@dinaralarab.com">info@dinaralarab.com</a></p>
+  <p>صفحة العقد: <a href="https://bscscan.com/token/0x3787523083Aec1A1F86D09000cd970DCeb6C7d04">BscScan</a></p>
+</section>
+<p class="note">دينار العرب عملة رقمية خاصة، وليست عملة دولة ولا وعدًا بربح. السيولة في السوق محدودة جدًا حاليًا، والسعر الظاهر في المحفظة قد لا يكون السعر الذي يمكن البيع به.</p>
 </div></div>
 <script>
 const TOKEN = "0x3787523083Aec1A1F86D09000cd970DCeb6C7d04";
@@ -154,13 +199,31 @@ function decodeName(data){
   const time = Number(BigInt("0x" + raw.slice(64, 128)));
   return { name: new TextDecoder().decode(arr), time };
 }
+const setupMode = new URLSearchParams(location.search).has("activate");
 async function loadNames(){
+  const area = document.getElementById("registry-area");
   const box = document.getElementById("names");
   const empty = document.getElementById("empty");
-  const live = await codeAt(REGISTRY);
+  let live;
+  try { live = await codeAt(REGISTRY); }
+  catch (error) {
+    if (setupMode) { area.hidden = false; empty.textContent = "تعذر الاتصال بالشبكة. حدّث الصفحة."; }
+    return;
+  }
+  area.hidden = !live && !setupMode;
   document.getElementById("activate").hidden = live;
   if (!live){ empty.textContent = "السجل لم يُفعّل بعد. التفعيل مرة واحدة من زر تفعيل السجل."; box.innerHTML = ""; return; }
-  const logs = await rpc("eth_getLogs", [{ address: REGISTRY, topics: [TOPIC], fromBlock: "0x0", toBlock: "latest" }]);
+  document.getElementById("registry-status-en").textContent = "The registry is active and available on this page.";
+  let logs;
+  try { logs = await rpc("eth_getLogs", [{ address: REGISTRY, topics: [TOPIC], fromBlock: "0x0", toBlock: "latest" }]); }
+  catch (error) {
+    box.innerHTML = "";
+    const link = document.createElement("a");
+    link.href = "https://bscscan.com/address/" + REGISTRY + "#events";
+    link.textContent = "BscScan";
+    empty.replaceChildren("تعذر عرض الأسماء الآن. يمكنك مراجعتها على ", link);
+    return;
+  }
   const rows = (logs || []).map(log => {
     const who = "0x" + log.topics[1].slice(-40);
     return { who, ...decodeName(log.data) };
@@ -218,7 +281,8 @@ document.getElementById("activate").onclick = async () => {
 };
 document.getElementById("register").onclick = async () => {
   const name = document.getElementById("name").value.trim();
-  if (name.length < 2 || name.length > 32){ setStatus("الاسم من حرفين إلى 32 حرفاً."); return; }
+  const size = new TextEncoder().encode(name).length;
+  if (size < 2 || size > 32){ setStatus("الاسم يجب أن يكون بين حرفين و16 حرفًا عربيًا، أو 32 حرفًا إنجليزيًا."); return; }
   try {
     if (!(await codeAt(REGISTRY))) { setStatus("فعّل السجل أولاً."); document.getElementById("activate").hidden = false; return; }
     setStatus("تأكيد المحفظة.");
@@ -240,7 +304,6 @@ document.getElementById("register").onclick = async () => {
     await loadNames();
   } catch (error) { setStatus(error.message || "تعذر التسجيل."); }
 };
-function hex(value, bytes){ return value.toString(16).padStart(bytes * 2, "0"); }
 loadNames();
 </script>
 </body></html>
